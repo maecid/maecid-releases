@@ -1,0 +1,45 @@
+{
+  "productName": "MAECID",
+  "version": "2.0.4",
+  "releaseDate": "2026-12-15",
+  "channel": "stable",
+  "portalUrl": "https://maecid-portal.web.app",
+  "githubReleasesUrl": "https://github.com/maecid/maecid-releases/releases",
+  "minSystem": {
+    "macos": "macOS 12 Monterey o superior (Apple Silicon M1–M4 e Intel)",
+    "windows": "Windows 10 / 11 (64-bit)"
+  },
+  "notes": [
+    "Módulo Consular completo con firma electrónica y sello oficial condicionados a aprobación del supervisor.",
+    "Verificación pública QR sincronizada en tiempo real con códigos ISO-3 de nacionalidad.",
+    "Módulo Recepción conectado en directo a los avisos y noticias del portal web de la Embajada.",
+    "Radar aeronáutico DCAS en vivo sobre cartografía Esri ArcGIS con selección de capas.",
+    "Base única de personal en Firebase Firestore y centro de comprobación automática de actualizaciones."
+  ],
+  "downloads": {
+    "macArm64": {
+      "label": "macOS (Apple Silicon M1–M4)",
+      "fileName": "MAECID-2.0.4-arm64.dmg",
+      "url": "https://github.com/maecid/maecid-releases/releases/download/v2.0.4/MAECID-2.0.4-arm64.dmg",
+      "available": true,
+      "size": "223.7 MB",
+      "sha256": "41dc2288b6466b5f77ecdf395d2fcbca29464f6de69bb054522b0c791e91224a"
+    },
+    "macX64": {
+      "label": "macOS (Intel 64-bit)",
+      "fileName": "MAECID-2.0.4-x64.dmg",
+      "url": "https://github.com/maecid/maecid-releases/releases/download/v2.0.4/MAECID-2.0.4-x64.dmg",
+      "available": true,
+      "size": "228.5 MB",
+      "sha256": "1742381684f6bab7f980d2994557e9a13558763557f1ac548fd936679e755412"
+    },
+    "winX64": {
+      "label": "Windows 10 / 11 (64-bit)",
+      "fileName": "MAECID-Setup-2.0.4.exe",
+      "url": "https://github.com/maecid/maecid-releases/releases/download/v2.0.4/MAECID-Setup-2.0.4.exe",
+      "available": true,
+      "size": "168.7 MB",
+      "sha256": "3a87fd953f0b3e58e0228f469468c43406bf2f228ba637022e6ab2e87e068f41"
+    }
+  }
+}
