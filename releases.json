@@ -1,7 +1,7 @@
 {
   "productName": "MAECID",
   "version": "2.0.4",
-  "releaseDate": "2026-12-15",
+  "releaseDate": "2026-12-17",
   "channel": "stable",
   "portalUrl": "https://maecid-portal.web.app",
   "githubReleasesUrl": "https://github.com/maecid/maecid-releases/releases",
@@ -22,16 +22,16 @@
       "fileName": "MAECID-2.0.4-arm64.dmg",
       "url": "https://github.com/maecid/maecid-releases/releases/download/v2.0.4/MAECID-2.0.4-arm64.dmg",
       "available": true,
-      "size": "223.7 MB",
-      "sha256": "41dc2288b6466b5f77ecdf395d2fcbca29464f6de69bb054522b0c791e91224a"
+      "size": "222.1 MB",
+      "sha256": "3581a1210be39b754083375f18e9ac6b80608ffebc5b36f1220fac4e5383a748"
     },
     "macX64": {
       "label": "macOS (Intel 64-bit)",
       "fileName": "MAECID-2.0.4-x64.dmg",
       "url": "https://github.com/maecid/maecid-releases/releases/download/v2.0.4/MAECID-2.0.4-x64.dmg",
       "available": true,
-      "size": "228.5 MB",
-      "sha256": "1742381684f6bab7f980d2994557e9a13558763557f1ac548fd936679e755412"
+      "size": "229.3 MB",
+      "sha256": "fbd5758a4ded8ee0b9fa21cd8d334597a21e896d9cf77d4f1004556c0fd34648"
     },
     "winX64": {
       "label": "Windows 10 / 11 (64-bit)",
